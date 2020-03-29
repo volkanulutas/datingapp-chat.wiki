@@ -1,0 +1,1 @@
+`https://medium.com/kodgemisi/project-lombok-6d2490df8adf`
